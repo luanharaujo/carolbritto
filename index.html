@@ -1,19 +1,78 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-BR">
+
 <head>
-  <meta charset="utf-8">
-  <title>Carol Britto — Portfolio (Under Construction)</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-    h1{font-weight:600;margin:0;text-align:center}
-    p{opacity:.7;margin-top:.5rem;text-align:center}
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carol Britto | Dançarina & Artista</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <main>
-    <h1>Carol Britto’s portfolio — under construction</h1>
-    <p>Check back soon.</p>
-  </main>
+
+  <header>
+    <div class="logo">CAROL BRITTO</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <!-- Optional: Add a video background here if available, for now using CSS/Image fallback -->
+    <div class="hero-content">
+      <h1>Carol Britto</h1>
+      <p>Dancer • Musical Theater • International Performer</p>
+      <a href="assets/Carol_Britto_Resume.pdf" download class="btn">Download Resume</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <p>Versatile artist with extensive experience in Urban Dance, Contemporary, Jazz, Circus and Musical Theater. Specialized
+        in high-energy performances and character work for international audiences. Upcoming tour: Turkey 2025.</p>
+      <div class="skills">
+        <span class="skill-tag">Urban Dance</span>
+        <span class="skill-tag">Contemporary</span>
+        <span class="skill-tag">Jazz</span>
+        <span class="skill-tag">Samba</span>
+        <span class="skill-tag">Circus</span>
+        <span class="skill-tag">Musical Theater</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <!-- Items will be injected here by script.js -->
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="social-links">
+      <a href="https://instagram.com/carolbritt0" target="_blank">Instagram</a>
+      <a href="mailto:eucarolbritto@gmail.com">Email</a>
+      <a href="https://wa.me/5511962175887">WhatsApp</a>
+    </div>
+    <p>&copy; 2024 Carol Britto. All rights reserved.</p>
+  </footer>
+
+  <div id="lightbox" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <div id="lightbox-content"></div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
+
 </html>
